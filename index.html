@@ -1,1224 +1,312 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Cunzhou Ran's personal website</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Premium Bootstrap 4 Landing Page Template" />
-    <meta name="keywords" content="bootstrap 4, premium, marketing, multipurpose" />
-    <meta content="Zoyothemes" name="author" />
-    <!-- favicon -->
+    <meta charset="utf-8">
+    <title>Cunzhou Ran | Computer science, mathematics and music</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cunzhou Ran studies computer science and mathematics at The University of Texas at Austin, builds AI systems, and produces music.">
+    <meta name="author" content="Cunzhou Ran">
+    <meta name="theme-color" content="#161C21">
     <link rel="shortcut icon" href="images/favicon.ico">
-    <!-- Bootstrap -->
-    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
-    <!-- MK Lightbox -->
-    <link href="css/mklb.css" rel="stylesheet" type="text/css" />
-    <!-- Icons -->
-    <link href="css/materialdesignicons.min.css" rel="stylesheet" type="text/css" />
-    <!-- Slider -->
-    <link href="css/tiny-slider.css" rel="stylesheet" />
-    <!-- Main css File -->
-    <link href="css/style.css" rel="stylesheet" type="text/css" id="theme-opt" />
-    <link href="css/colors/default.css" rel="stylesheet" id="color-opt" />
-    <style>
-        video {
-            max-width: 100%;
-            max-height: 100%;
-            width: auto;
-            height: auto;
-            margin: auto;
-        }
-    </style>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap">
+    <link rel="stylesheet" href="css/site.css">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 
-<body data-bs-spy="scroll" data-bs-target="#navbar-navlist" data-bs-offset="20">
-    <!-- Loader -->
-    <div id="preloader">
-        <div id="status">
-            <div class="spinner">
-                <div class="double-bounce1"></div>
-                <div class="double-bounce2"></div>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="bar" id="bar">
+        <a class="bar-name" href="#home">Cunzhou Ran</a>
+        <button class="bar-toggle" type="button" aria-expanded="false" aria-controls="bar-links">Menu</button>
+        <nav class="bar-links" id="bar-links" aria-label="Main">
+            <a href="#university">University</a>
+            <a href="#courses">Courses</a>
+            <a href="#music">Music</a>
+            <a href="#stage">Stage</a>
+            <a href="#activities">Activities</a>
+            <a href="#research">Research</a>
+            <a href="https://claude.ai/artifact/E6ExkRehByJmaMTnWMPcRy">Travel</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <span class="bar-progress" aria-hidden="true"></span>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-copy wrap">
+                <h1 class="name" aria-label="Cunzhou Ran">
+                    <span class="name-line" aria-hidden="true">Cunzhou</span>
+                    <span class="name-line" aria-hidden="true">Ran</span>
+                </h1>
+                <p class="hero-lede">I study computer science and mathematics at The University of Texas at Austin. I make AI systems run faster, and I produce music.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-main" type="button" data-play="stellar"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg><span>Play Stellar Reverie</span></button>
+                    <a class="btn btn-line" href="#university">See my college years</a>
+                </div>
             </div>
-        </div>
+        </section>
+
+        <!-- About -->
+        <section class="about wrap" aria-label="About me">
+            <p class="about-text">I went to Jinan Foreign Language School, then moved to Austin for college. Away from the keyboard I like <span class="swap" id="swap">travelling</span></p>
+            <dl class="facts">
+                <div><dt>Studying</dt><dd>Computer Science and Mathematics</dd></div>
+                <div><dt>Based in</dt><dd>Austin, Texas</dd></div>
+                <div><dt>Languages</dt><dd>Chinese, English, Spanish</dd></div>
+                <div><dt>Nationality</dt><dd>Chinese</dd></div>
+            </dl>
+        </section>
+
+        <!-- University -->
+        <section class="uni" id="university" aria-labelledby="uni-title">
+            <div class="wrap uni-head">
+                <h2 id="uni-title" data-wipe>The University of Texas at Austin</h2>
+                <p>Four years arranged like a song, with a track each for my degree, internships, projects and research.</p>
+            </div>
+
+            <div class="arr" id="arr">
+                <div class="arr-stage">
+                    <div class="arr-board" id="arr-board">
+                        <div class="arr-labels" aria-hidden="true">
+                            <span></span><span>Degree</span><span>Internships</span><span>Systems</span><span>Full stack</span><span>Research</span>
+                        </div>
+                        <div class="arr-view">
+                            <div class="arr-track" id="arr-track"></div>
+                            <div class="arr-head" aria-hidden="true"><b id="arr-date"></b></div>
+                        </div>
+                    </div>
+
+                    <div class="takes wrap" id="takes">
+                        <article class="take" data-lane="1" data-from="2024-08" data-to="2028-01" data-at="2024-11" data-clip="B.S. Computer Science and Mathematics" data-color="orange">
+                            <header><p class="when">2024 – 2028</p><h3>B.S. Computer Science and Mathematics</h3><p class="where">The University of Texas at Austin</p></header>
+                            <div class="take-body">
+                                <p>Two majors that keep meeting each other: systems and machine learning on one side, probability, statistics and linear algebra on the other. What I care about most is AI infrastructure, meaning how models are scheduled, compressed and served.</p>
+                                <p><a href="#courses">Play my coursework</a></p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="2" data-from="2025-06" data-to="2025-08" data-at="2025-07" data-clip="Inspur" data-color="green">
+                            <header><p class="when">Jun – Aug 2025</p><h3>Software engineer intern</h3><p class="where">Inspur Enterprise Cloud, Jinan</p></header>
+                            <div class="take-body">
+                                <p>Built a hospital appointment prototype on my own: a WeChat Mini Program in Taro, React and TypeScript, with Node.js, Express and PostgreSQL behind it. It covers schedule setup, sharing and booking, and the server rejects overlapping appointments.</p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="3" data-from="2025-09" data-to="2025-12" data-at="2025-11" data-clip="Pintos" data-color="teal">
+                            <header><p class="when">Sep – Dec 2025</p><h3>Pintos operating system</h3><p class="where">Educational operating system</p></header>
+                            <div class="take-body">
+                                <p>Implemented preemptive priority scheduling with nested priority donation, then virtual memory with lazy loading, swap and clock page replacement.</p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="2" data-from="2026-05" data-to="2026-08" data-at="2026-05" data-clip="Intel" data-color="green">
+                            <header><p class="when">May – Aug 2026</p><h3>Software engineer intern</h3><p class="where">Intel, Shanghai</p></header>
+                            <div class="take-body">
+                                <p>Made vision and image models run faster on Intel CPUs, GPUs and NPUs with OpenVINO: INT8 and INT4 compression, per-stage profiling, and parity tests that caught text landing in the wrong batch slots.</p>
+                                <ul class="reads">
+                                    <li><b>2.8×</b>PaddleOCR-VL speedup, end to end</li>
+                                    <li><b>27%</b>less memory for the same model</li>
+                                    <li><b>5.9 FPS</b>PP-OCRv6, up from 0.5 in the first port</li>
+                                </ul>
+                                <p><a href="https://github.com/tomran123/intel_cunzhou">Intel portfolio on GitHub</a></p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="3" data-from="2026-06" data-to="2026-07" data-at="2026-06" data-clip="OS-vLLM" data-color="teal">
+                            <header><p class="when">Jun – Jul 2026</p><h3>OS-vLLM</h3><p class="where">Fault-tolerant LLM serving, team project</p></header>
+                            <div class="take-body">
+                                <p>A prototype that splits LLM serving into separate prefill and decode workers on openEuler, with prompt-aware routing, health tracking, retries and failover. After a prefill process was killed, its supervisor had it running again in 1.52 seconds.</p>
+                                <p><a href="https://github.com/tomran123/os_vllm">OS-vLLM on GitHub</a></p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="4" data-from="2026-07" data-to="2026-08" data-at="2026-08" data-clip="WealthPortfolio" data-color="violet">
+                            <header><p class="when">Jul – Aug 2026</p><h3>WealthPortfolio</h3><p class="where">Asset management with an auditable AI agent</p></header>
+                            <div class="take-body">
+                                <p>A full-stack platform built around a double-entry transaction ledger. The AI agent has 65 typed tools, and nothing is written until a person confirms it. Built with Next.js, FastAPI, PostgreSQL, RabbitMQ and Celery.</p>
+                                <p><a href="https://github.com/tomran123/wealthprofolio">WealthPortfolio on GitHub</a></p>
+                            </div>
+                        </article>
+
+                        <article class="take" data-lane="5" data-from="2026-10" data-to="now" data-at="2026-11" data-clip="Research" data-color="orange">
+                            <header><p class="when"><i class="rec"></i>Oct 2026 – now</p><h3>Undergraduate research assistant</h3><p class="where">The University of Texas at Austin</p></header>
+                            <div class="take-body">
+                                <p>Working on GPU scheduling for live video generation: deciding, in real time, which GPU should carry which stream. This one is still recording.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coursework sequencer -->
+        <section class="courses" id="courses" aria-labelledby="courses-title">
+            <div class="deck">
+                <canvas id="roll-canvas" aria-hidden="true"></canvas>
+                <div class="wrap sec-head">
+                <h2 id="courses-title" data-wipe>Coursework you can play</h2>
+                <p>Every course is an instrument. Systems keep the beat, mathematics carries the harmony, algorithms and machine learning take the lead. Press play, then switch steps on and off.</p>
+                </div>
+            </div>
+            <div class="wrap"><div class="rack">
+                <div class="rack-bar">
+                    <button class="btn btn-main" type="button" id="seq-play" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg><span>Play pattern</span></button>
+                    <button class="btn btn-line" type="button" id="seq-shuffle">Shuffle</button>
+                    <button class="btn btn-line" type="button" id="seq-clear">Clear</button>
+                </div>
+                <div class="rack-rows" id="rack"></div>
+            </div></div>
+        </section>
+
+        <!-- Music -->
+        <section class="music" id="music" aria-labelledby="music-title">
+            <div class="wrap sec-head">
+                <h2 id="music-title" data-wipe>Songs I produced</h2>
+                <p>Three originals. The waveforms are measured from the recordings, so click anywhere on one to jump there.</p>
+            </div>
+            <div class="wrap songs">
+                <article class="song" data-song="autumn" style="--c:var(--orange)">
+                    <button class="cover" type="button" data-play="autumn" aria-label="Play Autumn Serenade of Love"><img src="images/web/autumn.webp" width="800" height="803" alt="Painting of a couple with a guitar among autumn leaves" loading="lazy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+                    <div class="song-main"><h3>Autumn Serenade of Love</h3><canvas class="wave" data-wave="autumn" role="slider" tabindex="0" aria-label="Seek in Autumn Serenade of Love"></canvas></div>
+                </article>
+                <article class="song" data-song="stellar" style="--c:var(--teal)">
+                    <button class="cover" type="button" data-play="stellar" aria-label="Play Stellar Reverie"><img src="images/web/stellar.webp" width="800" height="800" alt="Painting of a dancer among stars" loading="lazy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+                    <div class="song-main"><h3>Stellar Reverie</h3><canvas class="wave" data-wave="stellar" role="slider" tabindex="0" aria-label="Seek in Stellar Reverie"></canvas></div>
+                </article>
+                <article class="song" data-song="wind" style="--c:var(--violet)">
+                    <button class="cover" type="button" data-play="wind" aria-label="Play Whispers of the Wind"><img src="images/web/wind.webp" width="800" height="812" alt="Painting of a woman with wind-blown hair and golden leaves" loading="lazy"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+                    <div class="song-main"><h3>Whispers of the Wind</h3><canvas class="wave" data-wave="wind" role="slider" tabindex="0" aria-label="Seek in Whispers of the Wind"></canvas></div>
+                </article>
+            </div>
+            <div class="wrap mv">
+                <div>
+                    <h3>The music video</h3>
+                    <p>Autumn Serenade of Love tells the story of finding love in the warm embrace of autumn.</p>
+                </div>
+                <video controls preload="metadata" playsinline src="images/musicmv.mp4" aria-label="Music video of Autumn Serenade of Love"></video>
+            </div>
+        </section>
+
+        <!-- Stage -->
+        <section class="stage" id="stage" aria-labelledby="stage-title">
+            <div class="stage-pin">
+                <div class="stage-frame"><img src="images/web/first-class.webp" width="1800" height="1324" alt="Cunzhou performing First Class on stage at Capperland" loading="lazy"></div>
+                <div class="stage-copy wrap">
+                    <h2 id="stage-title">First Class, live at Capperland</h2>
+                    <p>I performed Jack Harlow’s “First Class” for an audience of more than 1,000, after three selection rounds with over 100 competitors.</p>
+                    <button class="btn btn-main" type="button" id="stage-open"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg><span>Watch the performance</span></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Activities -->
+        <section class="acts wrap" id="activities" aria-labelledby="acts-title">
+            <div class="sec-head">
+                <h2 id="acts-title" data-wipe>Before college</h2>
+                <p>What I was building, teaching and running at Jinan Foreign Language School.</p>
+            </div>
+            <div class="shots">
+                <button class="shot s1" type="button" data-full="images/web/soterea.webp"><img src="images/web/soterea.webp" width="1440" height="1080" alt="Group photo at the end of the Soterea internship" loading="lazy"><span><b>Internship at Soterea</b>Group photo on the last day</span></button>
+                <button class="shot s2" type="button" data-full="images/web/talkbridge-app.webp"><img src="images/web/talkbridge-app.webp" width="1440" height="1076" alt="TalkBridge running in the iPhone simulator beside its code" loading="lazy"><span><b>TalkBridge</b>An app for practicing spoken English with generative AI</span></button>
+                <button class="shot s3" type="button" data-full="images/web/talkbridge-school.webp"><img src="images/web/talkbridge-school.webp" width="1440" height="1062" alt="Cunzhou introducing TalkBridge to a primary school class" loading="lazy"><span><b>“Speak Up” at Jinan Sunshine 100 Primary School</b>Introducing TalkBridge to the students</span></button>
+                <button class="shot s4" type="button" data-full="images/web/finance-club.webp"><img src="images/web/finance-club.webp" width="1440" height="1080" alt="Cunzhou lecturing at the Finance Club" loading="lazy"><span><b>Finance Club</b>Lecturing as vice president</span></button>
+                <button class="shot s5" type="button" data-full="images/web/fl-studio.webp"><img src="images/web/fl-studio.webp" width="1440" height="1069" alt="An FL Studio project with several tracks" loading="lazy"><span><b>More than five demos in FL Studio</b>One of the projects</span></button>
+            </div>
+            <ul class="roles">
+                <li><h3>Class monitor</h3><p>Supervised attendance and discipline, organized class events such as the New Year party, and passed on requirements from the school.</p></li>
+                <li><h3>Head of the dormitory</h3><p>Kept the dormitory safe and inclusive, enforced regulations, organized bonding activities and addressed residents’ concerns.</p></li>
+                <li><h3>Volunteer Association member</h3><p>Greeted guests, kept order, cleaned venues and carried loads at the Insiders drama festival, the coming-of-age ceremony and the mini-marathon.</p></li>
+                <li><h3>Vice president, Finance Club</h3><p>Hosted lectures on stock valuation, portfolio risk and investment reports for 31 members, and led teams in competitions such as SIC and LIBF.</p></li>
+                <li><h3>Vice president, Math Club</h3><p>Hosted lectures on calculus, number theory and linear algebra, and coached over 20 members. Their average AMC score improved by 28%.</p></li>
+                <li><h3>AP CSP class representative</h3><p>Helped classmates with course questions, ran study groups and collected feedback to improve the class.</p></li>
+            </ul>
+        </section>
+
+        <!-- Research -->
+        <section class="papers wrap" id="research" aria-labelledby="papers-title">
+            <div class="sec-head">
+                <h2 id="papers-title" data-wipe>Early research and internship</h2>
+                <p>Three published papers and one internship from high school. Open any of them to read more.</p>
+            </div>
+            <div class="paper-list">
+                <details>
+                    <summary><h3>Emotion Analysis of Dialogue Text Based on ChatGPT: A Research Study</h3><p>2023 International Conference on Algorithms, High Performance Computing and Artificial Intelligence</p></summary>
+                    <div><p>Emotions are important signals in human communication in daily life and are also considered a crucial factor in human-machine interaction. Conducting emotion analysis based on text data holds significant importance for expanding the scope of machine applications and enhancing interactivity. In this paper, we conduct emotion analysis research using the public Twitter dataset, focusing on two widely used models in the current NLP field for emotion analysis: the Convolutional Neural Network (CNN) and Bidirectional Long Short-Term Memory (BiLSTM). Additionally, we explore the application of large pre-trained language models, represented by ChatGPT, in the domain of emotion analysis. The experimental results indicate that while CNN and BiLSTM models achieve relatively high accuracy in supervised emotion analysis, ChatGPT demonstrates superior performance in unsupervised learning for emotion analysis. Furthermore, the exploration of emotion analysis based on ChatGPT reveals some previously unnoticed issues.</p></div>
+                </details>
+                <details>
+                    <summary><h3>Application of Statistics in Financial Risk Management</h3><p>China Science and Technology Fortune</p></summary>
+                    <div><p>As a powerful tool, statistics plays a key role in finance, especially in risk management. This dissertation provides an in-depth study of the application of statistics in financial risk management, including risk metrics, portfolio optimization, and market risk analysis, as well as introduces several common statistical methods and models, such as VaR, CVaR, mean-variance optimization, Markowitz Portfolio Theory, volatility modeling, factor modeling, and time-series analysis, and describes their roles in risk management decision making.</p></div>
+                </details>
+                <details>
+                    <summary><h3>Application of Artificial Intelligence Technology in Intelligent Driving Control</h3><p>Explore Science</p></summary>
+                    <div><p>Artificial intelligence technology has effectively promoted the progress and development of intelligent driving technology, and learning methods such as deep learning and machine learning have also been applied to the application of intelligent driving technology, which actually improves the comfort and safety of intelligent driving technology. This paper studies the advantages and limitations of artificial intelligence methods in intelligent driving control, in order to provide reference for the design of intelligent driving control systems.</p></div>
+                </details>
+                <details>
+                    <summary><h3>Software developer intern, Soterea</h3><p>Intelligent driving for commercial vehicles</p></summary>
+                    <div><p>I developed the software for a Raspberry Pi car. It supports manual control of speed, direction and steering, and two intelligent driving modes: one based on image analysis and infrared obstacle avoidance, the other on deep learning with an accuracy of up to 91%. The camera can switch between original, black and white, binarized and masked views, take photos, and be turned on or off. I received the outstanding student award, one of three among more than 20.</p><p><a href="https://github.com/tomran123/raspberry_pi_project">Raspberry Pi car on GitHub</a></p></div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Travel map, a separate page -->
+        <a class="travel" id="travel" href="https://claude.ai/artifact/E6ExkRehByJmaMTnWMPcRy">
+            <span class="wrap travel-in">
+                <span class="travel-title">18 countries,<br>96 cities and regions</span>
+                <span class="travel-note">Open my travel map: a globe you can spin, with the places I have been since 2010. The page is in Chinese.</span>
+                <svg class="travel-arrow" viewBox="0 0 120 40" aria-hidden="true"><path d="M0 20h112M94 3l18 17-18 17"/></svg>
+            </span>
+        </a>
+
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap contact-in">
+                <div>
+                    <h2 id="contact-title" data-wipe>Say hello</h2>
+                    <a class="mail" href="mailto:rancunzhou123@gmail.com">rancunzhou123@gmail.com</a>
+                    <p><a href="tel:+8615692379116">+86 156-9237-9116</a><br>Austin, Texas</p>
+                    <ul class="links">
+                        <li><a href="https://github.com/tomran123">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/cunzhouran">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/rancunzhou/">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/profile.php?id=100084331074736">Facebook</a></li>
+                    </ul>
+                </div>
+                <form id="contact-form" action="mailto:rancunzhou123@gmail.com" method="post" enctype="text/plain">
+                    <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+                    <label>Subject<input name="subject" type="text" required></label>
+                    <label>Message<textarea name="message" rows="5" required></textarea></label>
+                    <button class="btn btn-main" type="submit">Write the email</button>
+                    <p class="hint">Opens your email app with the message filled in.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Player, shown once a song starts -->
+    <div class="player" id="player" role="region" aria-label="Music player" hidden>
+        <img id="player-cover" src="images/web/stellar.webp" width="48" height="48" alt="">
+        <button class="player-btn" type="button" id="player-toggle" aria-label="Pause"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12.5-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+        <div class="player-text"><b id="player-title"></b><span id="player-time">0:00</span></div>
+        <canvas id="player-bars" aria-hidden="true"></canvas>
+        <button class="player-btn" type="button" id="player-close" aria-label="Stop and close player"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7.4 7.4 6 12 10.6 16.6 6 18 7.4 13.4 12l4.6 4.6-1.4 1.4-4.6-4.6L7.4 18 6 16.6l4.6-4.6z"/></svg></button>
     </div>
-    <!-- Loader -->
 
-    <!-- Navbar Start -->
-    <nav id="navbar" class="navbar navbar-expand-lg fixed-top navbar-custom navbar-light sticky">
-        <div class="container">
-            <!-- Logo container-->
-            <a class="logo" href="javascript:void(0)">Cunzhou_Ran</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
-                aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                <i class="mdi mdi-menu"></i>
-            </button><!--end button-->
-
-            <div class="collapse navbar-collapse navigation" id="navbarCollapse">
-                <ul id="navbar-navlist" class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">Home</a>
-                    </li><!--end nav item-->
-                    <li class="nav-item">
-                        <a class="nav-link" href="#news">Music</a>
-                    </li><!--endnav item-->
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Activities</a>
-                    </li><!--end nav item-->
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">Position</a>
-                    </li><!--end nav item-->
-                    <li class="nav-item">
-                        <a class="nav-link" href="#resume">Academic</a>
-                    </li><!--end nav item-->
-        
-                    
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li><!--end nav item-->
-                    <!-- <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="" id="navbarDropdown" role="button"
-                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Pages
-                        </a>
-                        <div class="dropdown-menu rounded m-0" aria-labelledby="navbarDropdown">
-                            <div class="container ms-0 ms-md-0">
-                                <div class="row">
-                                    <div class="col-md-12">
-                                        <a class="dropdown-item" href="page-blog.html">Blog</a>
-                                        <a class="dropdown-item" href="page-blog-detail.html">Blog Detail</a>
-                                        <a class="dropdown-item" href="page-portfolio.html">Portfolio</a>
-                                        <a class="dropdown-item" href="page-portfolio-detail.html">Portfolio Detail</a>
-                                    </div>end col-->
-                    <!-- </div>end row -->
-                    <!-- </div>end container -->
-                    <!-- </div>
-                    </li>end nav item -->
-                </ul>
-
-                <ul class="top-right text-end list-unstyled list-inline mb-0 mt-2 mt-sm-0 nav-social">
-                    <li class="list-inline-item me-2"><a
-                            href="https://www.facebook.com/profile.php?id=100084331074736"><i
-                                class="mdi mdi-facebook"></i></a>
-                    </li>
-                    <!-- <li class="list-inline-item me-2"><a href="javascript:void(0)"><i class="mdi mdi-twitter"></i></a>
-                    </li> -->
-                    <li class="list-inline-item"><a href="https://www.instagram.com/rancunzhou/"><i
-                                class="mdi mdi-instagram"></i></a></li>
-                </ul>
-
-            </div>
-        </div><!--end container-->
-    </nav><!--end navbar-->
-    <!-- Navbar End -->
-
-    <!-- Hero Area -->
-    <div class="hero-area position-relative bg-half-120 pb-0" style="background-image:url('images/home/home-shape.png')"
-        id="home">
-        <!--<div class="bg-overlay"></div>-->
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-7 col-md-7 align-items-center">
-                    <div class="title-heading mt-4 py--50">
-                        <div class="alert alert-transparent alert-pills shadow" role="alert">
-                            <span class="badge badge-pill badge-primary me-1">Hot</span>
-                            <span class="content">Welcome to visit my personal website !</span>
-                        </div>
-                        <h1 class="heading text-black">Here I am Cunzhou Ran</h1>
-                        <p class="pera-title text-light-muted"> As a high school student at Jinan Foreign Language
-                            School, I prioritize academic excellence, actively engage in school clubs, demonstrate
-                            strong self-management and organizational skills, showcase leadership and teamwork
-                            abilities, and possess cross-cultural understanding and an international perspective,
-                            contributing positively to success in a diverse environment. </p>
-                        <!-- <div class="hero-btn mt-4 pt-2">
-                            <a href="javascript:void(0)" class="btn btn-primary rounded me-2 mb-2">Hire Me</a>
-                            <a href="javascript:void(0)"
-                                class="btn btn-outline-primary rounded text-white mb-2">Download CV <i
-                                    data-feather="download" class="fea icon-sm"></i></a>
-                        </div> -->
-                    </div>
-                </div>
-                <div class="col-lg-5 col-md-5 mt-4 pt-2 mt-sm-0 pt-sm-0">
-                    <div class="home-image">
-                        <img src="images/WechatIMG7.jpg" alt="" class="img-fluid mx-auto position-relative">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <section class="bg-light">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="card public-profile border-0 rounded shadow" style="z-index: 1;">
-                        <div class="card-body">
-                            <div class="row align-items-center">
-                                <div class="col-lg-3 col-md-4 text-md-start">
-                                    <div class="about-details key-feature bg-light">
-                                        <div class="media-body content">
-                                            <h6 class="title mb-2">Personal Details</h6>
-                                            <div class="bor-bottom mt-2 mb-2"></div>
-                                            <p class="text-muted mb-2 mt-3 font-14"><a href="javascript:void(0)"
-                                                    class="text-black">Email: </a> rancunzhou123@gmail.com</p>
-                                            <p class="text-muted mb-2 font-14"><a href="javascript:void(0)"
-                                                    class="text-black">Languages: </a> Chinese, English, Spanish</p>
-                                            <p class="text-muted mb-0 font-14"><a href="javascript:void(0)"
-                                                    class="text-black">Nationality: </a> Chinese</p>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="col-lg-9 col-md-8">
-                                    <div class="row align-items-end">
-                                        <div class="col-md-12 text-md-start mt-4 mt-sm-0">
-                                            <h4 class="heading me-2">I like <span class="element text-primary"
-                                                    data-elements="Web Designer, Web Developer, Photographer"></span>
-                                                <span id="typed" class="text-primary"></span>
-                                            </h4>
-                                            <p class="text-light-muted mt-2">As a high school student at Jinan Foreign
-                                                Language School, I prioritize academic excellence, actively engage in
-                                                school clubs, demonstrate strong self-management and organizational
-                                                skills, showcase leadership and teamwork abilities, and possess
-                                                cross-cultural understanding and an international perspective,
-                                                contributing positively to success in a diverse environment.</p>
-                                            <!-- <img src="images/signature.png" height="35" alt=""> -->
-                                        </div><!--end col-->
-                                    </div><!--end row-->
-                                </div><!--end col-->
-                            </div><!--end row-->
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-        </div><!--end container-->
-    </section><!--end section -->
-
-
-    <!-- Blog Start -->
-    <section class="section bg-light" id="news">
-        <div class="container">
-
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">Some of the music I produced</h2>
-                            <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">Below are some of the
-                                songs I've created. Each block contains the cover, name and audio of the song inside.
-                            </p>
-                            <span></span>
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row">
-                <div class="col-lg-4 col-md-6">
-                    <div class="blog-post rounded customer-testi m-1">
-                        <div class="position-relative">
-                            <img src="images/atumn.png" class="img-fluid rounded-top" alt="">
-                        </div>
-                        <div class="content pt-4 pb-4 p-3">
-                            <h5 style="text-align: center">Autumn Serenade of Love</h5>
-                            <!-- <p class="text-light-muted mb-3"> -->
-                            <audio controls height="100" width="100" style="text-align: center"
-                                class="text-light-muted mb-3">
-                                 
-                                <source src="images/love3.wav">
-                                <!-- <source src="images/newsreport.ogg" type="audio/ogg"> -->
-
-                                <embed height="100" width="100" src="images/love3.wav">
-                            </audio>
-
-
-                            <!-- This is required when, for example, the final text is not
-                                    yet available.</p> -->
-                            <!-- <div class="post-meta d-flex justify-content-between mt-3">
-                                    <ul class="list-unstyled mb-0 d-flex justify-content-between">
-                                        <li class="list-inline-item me-2 mb-0"><a href="javascript:void(0)"
-                                                class="text-light-muted date"><i class="mdi mdi-calendar-edit me-1"></i>Dec
-                                                19</a></li>
-                                    </ul>
-                                    <a href="javascript:void(0)" class="text-muted readmore">Read More <i
-                                            class="mdi mdi-chevron-right"></i></a>
-                                </div> -->
-                        </div><!--end content-->
-                    </div><!--end blog post-->
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                    <div class="blog-post rounded customer-testi m-1">
-                        <div class="position-relative">
-                            <img src="images/stellar.png" class="img-fluid rounded-top" alt="">
-                        </div>
-                        <div class="content pt-4 pb-4 p-3">
-                            <h5 style="text-align: center">Stellar Reverie</h5>
-                            <!-- <p class="text-light-muted mb-3">This is required when, for example, the final text is not
-                                    yet available.</p> -->
-
-                            <audio controls height="100" width="100" style="text-align: center"
-                                class="text-light-muted mb-3">
-                                 
-                                <source src="images/stellar2.wav">
-                                <!-- <source src="images/newsreport.ogg" type="audio/ogg"> -->
-
-                                <embed height="100" width="100" src="images/stellar2.wav">
-                            </audio>
-
-
-
-                            <!-- <div class="post-meta d-flex justify-content-between mt-3">
-                                    <ul class="list-unstyled mb-0 d-flex justify-content-between">
-                                        <li class="list-inline-item me-2 mb-0"><a href="javascript:void(0)"
-                                                class="text-light-muted date"><i class="mdi mdi-calendar-edit me-1"></i>Feb
-                                                12</a></li>
-                                    </ul>
-                                    <a href="javascript:void(0)" class="text-muted readmore">Read More <i
-                                            class="mdi mdi-chevron-right"></i></a>
-                                </div> -->
-                        </div><!--end content-->
-                    </div><!--end blog post-->
-                </div>
-
-                <div class="col-lg-4 col-md-6">
-                    <div class="blog-post rounded customer-testi m-1">
-                        <div class="position-relative">
-                            <img src="images/wind.png" class="img-fluid rounded-top" alt="">
-                        </div>
-                        <div class="content pt-4 pb-4 p-3">
-                            <h5 style="text-align: center">Whispers of the Wind</h5>
-                            <audio controls height="100" width="100" style="text-align: center"
-                                class="text-light-muted mb-3">
-
-                                <source src="images/whisper1.wav">
-                                <!-- <source src="images/newsreport.ogg" type="audio/ogg"> -->
-
-                                <embed height="100" width="100" src="images/whisper1.wav">
-                            </audio>
-
-
-
-                            <!-- <p class="text-light-muted mb-3">This is required when, for example, the final text is not
-                                    yet available.</p> -->
-                            <!-- <div class="post-meta d-flex justify-content-between mt-3">
-                                    <ul class="list-unstyled mb-0 d-flex justify-content-between">
-                                        <li class="list-inline-item me-2 mb-0"><a href="javascript:void(0)"
-                                                class="text-light-muted date"><i class="mdi mdi-calendar me-1"></i>June
-                                                27</a></li>
-                                    </ul>
-                                    <a href="javascript:void(0)" class="text-muted readmore">Read More <i
-                                            class="mdi mdi-chevron-right"></i></a>
-                                </div> -->
-                        </div><!--end content-->
-                    </div><!--end blog post-->
-                </div>
-            </div><!--end row-->
-        </div><!--end container-->
-    </section>
-    <!--end section -->
-
-
-
-
-    <section class="section bg-white video-container">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">The music video of Autumn Serenade of Love</h2>
-                            <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">Autumn Serenade of Love is a song I produced that tells the story of finding love in the warm embrace of autumn. The following is the music video of this song.
-                            </p>
-                            <span></span>
-                        </div>
-
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row justify-content-center" style="text-align: center;">
-                <div class="col-12">
-                    <video width="640" height="360" controls>
-                        <source src="images/musicmv.mp4" type="video/mp4">
-                        您的浏览器不支持视频标签。
-                    </video>
-                </div>
-            </div>
-
-
-    </section>
-
-
-
-    <!-- Projects/Work Start -->
-    <section class="section bg-light" id="projects">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">Pictures of some activities</h2>
-                            <!-- <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">Obviously I'm a Web
-                                    Designer. Experienced with all stages of the development cycle for dynamic web projects.
-                                </p> -->
-                            <span></span>
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/Soterea.jpg" class="img-fluid" alt="work-image">
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">Internship in Soterea</a></h5>
-                                <h6 class="text-light tag mb-0">Group photo at the end</h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/Soterea.jpg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image">
-                                    <i data-feather="camera" class="fea icon-sm"></i>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/kouyuapp.jpg" class="img-fluid" alt="work-image">
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">TALKBRIDGE, an app for practicing spoken English with
-                                        generative AI.
-                                    </a></h5>
-                                <h6 class="text-light tag mb-0">Screenshot of Talkbridge and the code</h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/kouyuapp.jpg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i
-                                        data-feather="camera" class="fea icon-sm"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/financeclub.jpeg" class="img-fluid" alt="work-image">
-                            <!-- <video class="img-fluid" alt="work-image" ><source src="firstclass.mp4" type="video/mp4">
-                                        您的浏览器不支持视频标签。</video> -->
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">Vice president of Finance Club.
-                                    </a></h5>
-                                <h6 class="text-light tag mb-0">A photo of me lecturing at the Finance Club</h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/financeclub.jpeg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i
-                                        data-feather="camera" class="fea icon-sm"></i></a>
-                                <!-- <a href="javascript:void(0)" data-src="firstclass.mp4" data-gallery="myGal" class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i data-feather="camera" class="fea icon-sm"></i></a> -->
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/musicdemo.jpg" class="img-fluid" alt="work-image">
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">Made 5+ demo using FL studio
-                                    </a></h5>
-                                <h6 class="text-light tag mb-0">Screenshot of one demo</h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/musicdemo.jpg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i
-                                        data-feather="camera" class="fea icon-sm"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/talkbridge.jpg" class="img-fluid" alt="work-image">
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">“Speak Up” with Jinan Sunshine 100 Primary School
-                                    </a></h5>
-                                <h6 class="text-light tag mb-0">A picture of me introducing Talkrbidge to the students </h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/talkbridge.jpg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i
-                                        data-feather="camera" class="fea icon-sm"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div
-                        class="card border-0 work-container work-modern position-relative d-block overflow-hidden rounded">
-                        <div class="card-body p-0">
-                            <img src="images/fc.jpg" class="img-fluid" alt="work-image">
-                            <div class="overlay-work bg-dark"></div>
-                            <div class="content">
-                                <h5 class="mb-0"><a class="text-white title">Performing First Class at Capperland
-                                    </a></h5>
-                                <h6 class="text-light tag mb-0">Photo of me performing “first class”</h6>
-                            </div>
-                            <div class="icons text-center">
-                                <a href="javascript:void(0)" data-src="images/fc.jpg" data-gallery="myGal"
-                                    class="text-primary work-icon bg-white d-inline-block rounded-pill mfp-image"><i
-                                        data-feather="camera" class="fea icon-sm"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <!-- <div class="col-12 mt-4 pt-2">
-                        <div class="text-center">
-                            <a href="page-portfolio.html" class="btn btn btn-primary rounded">See More <i
-                                    class="mdi mdi-chevron-right"></i></a>
-                        </div>
-                    </div>end col -->
-            </div><!--end row-->
-        </div>
-        <!-- End container -->
-    </section>
-    <!-- Projects End -->
-
-
-     <!-- Testimonial Start -->
-     <section class="section bg-white video-container">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">The moment I perform First Class</h2>
-                            <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">I performed “First Class”
-                                by Jack Harlow at Capperland in front of 1000+ audience。 The show was chosen out of 100+
-                                competitors in 3 rounds of selection
-                            </p>
-                            <span></span>
-                        </div>
-
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row justify-content-center" style="text-align: center;">
-                <div class="col-12">
-                    <video width="640" height="360" controls>
-                        <source src="images/firstclass.mp4" type="video/mp4">
-                        您的浏览器不支持视频标签。
-                    </video>
-                </div>
-            </div>
-            <!--  <div class="client-review-slider">
-                            <div class="tiny-slide">
-                                <div class="client-review rounded shadow m-2">
-                                    <div class="align-items-center justify-content-start justify-content-sm-center">
-                                        <div class="col-sm-auto mb-4 mb-sm-0">
-                                            <img class="img-fluid avatar avatar-xl" src="images/client/01.jpg" alt="">
-                                        </div>
-                                        <div class="col pl-lg-4 clt-section">
-                                            <h5 class="clt-title mt-2 mb-2">Ralph Edwards</h5>
-                                            <ul class="list-unstyled float-right mb-0">
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                            </ul>
-                                        </div>
-                                        <p class="pera-title text-light-muted mb-0 mt-2">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="tiny-slide">
-                                <div class="client-review rounded shadow m-2">
-                                    <div class="align-items-center justify-content-start justify-content-sm-center">
-                                        <div class="col-sm-auto mb-4 mb-sm-0">
-                                            <img class="img-fluid avatar avatar-xl" src="images/client/female-4.jpg" alt="">
-                                        </div>
-                                        <div class="col pl-lg-4 clt-section">
-                                            <h5 class="clt-title mt-2 mb-2">Jenny Wilson</h5>
-                                            <ul class="list-unstyled float-right mb-0">
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                            </ul>
-                                        </div>
-                                        <p class="pera-title text-light-muted mb-0 mt-2">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="tiny-slide">
-                                <div class="client-review rounded shadow m-2">
-                                    <div class="align-items-center justify-content-start justify-content-sm-center">
-                                        <div class="col-sm-auto mb-4 mb-sm-0">
-                                            <img class="img-fluid avatar avatar-xl" src="images/client/male-1.jpg" alt="">
-                                        </div>
-                                        <div class="col pl-lg-4 clt-section">
-                                            <h5 class="clt-title mt-2 mb-2">Courtney Henry</h5>
-                                            <ul class="list-unstyled float-right mb-0">
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                            </ul>
-                                        </div>
-                                        <p class="pera-title text-light-muted mb-0 mt-2">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="tiny-slide">
-                                <div class="client-review rounded shadow m-2">
-                                    <div class="align-items-center justify-content-start justify-content-sm-center">
-                                        <div class="col-sm-auto mb-4 mb-sm-0">
-                                            <img class="img-fluid avatar avatar-xl" src="images/client/female-3.jpg" alt="">
-                                        </div>
-                                        <div class="col pl-lg-4 clt-section">
-                                            <h5 class="clt-title mt-2 mb-2">Esther Howard</h5>
-                                            <ul class="list-unstyled float-right mb-0">
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                                <li class="list-inline-item text-warning"><i class="mdi mdi-star"></i></li>
-                                            </ul>
-                                        </div>
-                                        <p class="pera-title text-light-muted mb-0 mt-2">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> -->
-            <!--end container -->
-
-    </section>
-    <!--end section -->
-
-
-
-    <!-- Service Start -->
-    <section class="section bg-light" id="services">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">Position & Duty</h2>
-                            <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">In school, I held many
-                                positions, including monitor of the class, club president, member of School Volunteer
-                                Association， AP CSP class representitive, and head of the dormitory
-                            </p>
-                            <span></span>
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="monitor" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">Monitor of the class</h3>
-                            <p class="text-light-muted mb-4">Supervised disciplinary issues like attendance; organized
-                                class-wide activities like New Year party; conveyed requirements from school
-                                administration.</p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="feather" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">Head of the dormitory</h3>
-                            <p class="text-light-muted mb-4">
-                                Supervised dormitory discipline to ensure safety & inclusiveness; enforced regulations;
-                                organized bonding activities; addressed residents’ concerns.
-                            </p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="disc" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">Member in Volunteer Association</h3>
-                            <p class="text-light-muted mb-4">Greeted guests, maintained order, cleaned up venues, &
-                                carried loads at events like Insiders drama festival, coming-of-age ceremony &
-                                mini-marathon.</p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="layout" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">Vice President of Finance Club</h3>
-                            <p class="text-light-muted mb-4">Hosted lectures on stock valuation, portfolio risk
-                                analysis, and investment reports writing with 31 members. Led teams to participate in
-                                competitions like SIC and LIBF..</p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="watch" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">Vice President of Math Club</h3>
-                            <p class="text-light-muted mb-4">Hosted lectures on calculus, number theory and linear
-                                algebra; coached 20+ members on math competitions, average grade improved by 28% in AMC.
-                            </p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
-                    <div class="feature-widget text-left rounded">
-                        <div class="services-icon text-primary mb-3">
-                            <i data-feather="target" class="fea icon-md"></i>
-                        </div>
-                        <div class="services-texts">
-                            <h3 class="title mb-3">AP CSP class representitive</h3>
-                            <p class="text-light-muted mb-4">Assisting peers with course-related queries and
-                                facilitating study groups. Gathering feedback from classmates to enhance the learning
-                                experience.</p>
-                            <!-- <a href="javascript:void(0)" class="text-primary">Read more <i class="mdi mdi-chevron-right"></i></a> -->
-                        </div>
-                    </div>
-                </div>
-            </div> <!-- end row -->
-        </div>
-    </section>
-    <!-- End Start -->
-
-
-
-    <!-- Start Section -->
-    <section class="section" id="resume">
-        <div class="container">
-
-            <div class="row justify-content-center align-items-center">
-                <div class="col-lg-4">
-                    <div class="work-content mt-4">
-                        <h2 class="text-capitalize">Research & Intern</h2>
-                        <p class="mb-0 text-light-muted">Here are all the reserach and internships I've done, with 3
-                            paper publications and 1 internship。</p>
-                        <!-- <a href="javascript:void(0)" class="btn btn btn-primary rounded mt-4 pt-2">See More <i class="mdi mdi-chevron-right"></i></a> -->
-                    </div>
-                </div>
-
-                <div class="col-lg-8">
-                    <div class="row">
-                        <div class="main-timeline">
-                            <div class="timeline mt-4">
-                                <a href="javascript:void(0)" class="timeline-content">
-                                    <div class="timeline-icon text-primary">
-                                        <i data-feather="feather" class="fea icon-md"></i>
-                                    </div>
-                                    <h3 class="title mb-0">Application of Statistics in<br> Financial
-                                        Risk Management</h3>
-                                    <small class="company">Published on China Science and Technology Fortune</small>
-                                    <span class="badge skill-badge education-badge badge-light">Author</span>
-                                    <p class="description text-light-muted mt-2">
-                                        Abstract: As a powerful tool, statistics plays a key role in finance, especially
-                                        in risk management. This dissertation provides an in-depth study of the
-                                        application of statistics in financial risk management, including risk metrics,
-                                        portfolio optimization, and market risk analysis, as well as introduces several
-                                        common statistical methods and models, such as VaR, CVaR, mean-variance
-                                        optimization, Markowitz Portfolio Theory, volatility modeling, factor modeling,
-                                        and time-series analysis, and describes their roles in risk management decision
-                                        making.
-
-
-                                    </p>
-                                </a>
-                            </div>
-                            <div class="timeline mt-4">
-                                <a href="javascript:void(0)" class="timeline-content">
-                                    <div class="timeline-icon text-primary">
-                                        <i data-feather="navigation" class="fea icon-md"></i>
-                                    </div>
-                                    <h3 class="title mb-0">Emotion Analysis of Dialogue Text Based<br> on ChatGPT : A
-                                        Research Study </h3>
-                                    <small class="company">Published on 2023 International Conference on Algorithms,
-                                    </small>
-                                    <br>
-                                    <small class="company"> High Performance Computing and Artificial Intelligence
-                                    </small>
-
-                                    </small>
-                                    <span class="badge skill-badge education-badge margin-50 badge-light">Author</span>
-                                    <p class="description text-light-muted mt-2">
-                                        Abstract: Emotions are important signals in human communication in daily life
-                                        and are also considered a crucial factor in human-machine interaction.
-                                        Conducting emotion analysis based on text data holds significant importance for
-                                        expanding the scope of machine applications and enhancing interactivity. In this
-                                        paper, we conduct emotion analysis research using the public Twitter dataset,
-                                        focusing on two widely used models in the current NLP field for emotion
-                                        analysis: the Convolutional Neural Network (CNN) and Bidirectional Long
-                                        Short-Term Memory (BiLSTM). Additionally, we explore the application of large
-                                        pre-trained language models, represented by ChatGPT, in the domain of emotion
-                                        analysis. The experimental results indicate that while CNN and BiLSTM models
-                                        achieve relatively high accuracy in supervised emotion analysis, ChatGPT
-                                        demonstrates superior performance in unsupervised learning for emotion analysis.
-                                        Furthermore, the exploration of emotion analysis based on ChatGPT reveals some
-                                        previously unnoticed issues.
-                                    </p>
-                                </a>
-                            </div>
-                            <div class="timeline mt-4">
-                                <a href="javascript:void(0)" class="timeline-content">
-                                    <div class="timeline-icon text-primary">
-                                        <i data-feather="package" class="fea icon-md"></i>
-                                    </div>
-                                    <h3 class="title mb-0">SOTEREA</h3>
-                                    <small class="company">A Commercial vehicle intelligent driving</small><br>
-                                    <small class="company">Corporation</small>
-                                    <span class="badge skill-badge education-badge badge-light">Software
-                                        Developer</span>
-                                    <p class="description text-light-muted mt-2">
-                                        I developed the software of a Raspberry Pi. which of
-                                        fers several functions, including manual control of the car's
-                                        speed (increase/decrease), forward and backward movement, steering,
-                                        two intelligent driving modes (Mode 1: based on image analysis and infrared
-                                        obstacle avoidance, Mode 2: deep learning with an accuracy of up to 91%),
-                                        camera mode switching (original, black and white, binarized, specific area
-                                        painted black and white), the ability to take photos, and the option to
-                                        open/close the camera. These functions allow the car to move in different ways
-                                        and perceive its environment, offering a wide range of control options and
-                                        diverse use cases. I received outstanding student award (3/20+)
-
-                                    </p>
-                                </a>
-                            </div>
-                            <div class="timeline mt-4">
-                                <a href="javascript:void(0)" class="timeline-content">
-                                    <div class="timeline-icon text-primary">
-                                        <i data-feather="package" class="fea icon-md"></i>
-                                    </div>
-                                    <h3 class="title mb-0">Application of Artificial Intelligence technology in
-                                        intelligent driving control
-                                    </h3>
-                                    <small class="company">Published on Explore Science</small>
-                                    <span class="badge skill-badge education-badge badge-light">Author</span>
-                                    <p class="description text-light-muted mt-2">
-                                        Abstract: Artificial intelligence technology has effectively promoted the
-                                        progress and development of intelligent driving technology, and learning methods
-                                        such as deep learning and machine learning have also been applied to the
-                                        application of intelligent driving technology, which actually improves the
-                                        comfort and safety of intelligent driving technology. This paper studies the
-                                        advantages and limitations of artificial intelligence methods in intelligent
-                                        driving control, in order to provide reference for the design of intelligent
-                                        driving control systems.
-                                    </p>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div><!-- end container -->
-    </section><!-- end section -->
-
-
-    <!-- Client Start
-        <section class="section fan-fact" style="background-image:url('images/bg-pattern.png')" id="about">
-            <div class="container">
-                <div class="row" id="counter">
-                    <div class="col-lg-3 col-6 my-3">
-                        <div class="card counter-box border-0 shadow text-center rounded py-3">
-                            <div class="card-body py-5">
-                                <h2 class="mb-0"><span class="counter-value" data-target="97">97</span>%</h2>
-                                <h5 class="counter-head mb-0">Happy Client </h5>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-6 my-3">
-                        <div class="card counter-box border-0 shadow text-center rounded py-3">
-                            <div class="card-body py-5">
-                                <h2 class="mb-0"><span class="counter-value" data-target="15">1</span> M </h2>
-                                <h5 class="counter-head mb-0">Download </h5>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="col-lg-3 col-6 my-3">
-                        <div class="card counter-box border-0 shadow text-center rounded py-3">
-                            <div class="card-body py-5">
-                                <h2 class="mb-0"><span class="counter-value" data-target="3261">30</span> + </h2>
-                                <h5 class="counter-head mb-0">Happy Users </h5>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-lg-3 col-6 my-3">
-                        <div class="card counter-box border-0 shadow text-center rounded py-3">
-                            <div class="card-body py-5">
-                                <h2 class="mb-0"><span class="counter-value" data-target="36">3</span> + </h2>
-                                <h5 class="counter-head mb-0">Years of expe. </h5>
-                            </div>
-                        </div>
-                    </div>
-                </div>end row -->
-    <!-- </div>end container -->
-    <!-- </section> -->
-    <!-- End Section Client -->
-
-
-    <!-- Skill & CTA START -->
-    <!-- <section class="cta-full">
-            <div class="container">
-                <div class="row position-relative">
-                    <div class="col-lg-4 padding-less img" style="background-image:url('images/skills.jpg')" data-jarallax='{"speed": 0.5}'></div><!-- end col -->
-    <!-- <div class="col-lg-8 offset-lg-5">
-                        <div class="cta-full-img-box">
-                            <div class="row justify-content-center">
-                                <div class="col-12 text-center mb-3">
-                                    <div class="container-title">
-                                        <div class="titles">
-                                            <h4 class="title title-line text-capitalize mb-4">Work Expertise</h4>
-                                        </div> -->
-    <!-- <p class="text-light-muted mx-auto width-max mb-0">Obviously I'm a Web Designer. Experienced with all stages of the development cycle for dynamic web projects.</p>
-                                    </div> -->
-    <!-- </div>end col -->
-    <!-- </div>end row -->
-
-    <!-- <div class="row align-items-center">
-                                <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/bootstrap.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">70%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/nodejs-icon.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">55%</span>
-                                        </div>
-                                    </div>
-                                </div>       -->
-    <!-- end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/react.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">68%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/post_gray_sql.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">75%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col     -->
-    <!-- </div>end row -->
-
-    <!-- <div class="row align-items-center">
-                                <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/amazons3.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">80%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/android.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">85%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/Angular.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">70%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col -->
-
-    <!-- <div class="col-lg-3 col-6 mt-4 pt-2">
-                                    <div class="card explore-feature border-0 text-center bg-white p-3">
-                                        <div class="card-body p-0">
-                                            <div class="skill-icon rounded-circle shadow-lg d-inline-block">
-                                                <img src="images/skills/mongodb.svg" alt="" class="img-fluid mx-auto">
-                                            </div>
-                                            <span class="badge skill-badge badge-light">65%</span>
-                                        </div>
-                                    </div> -->
-    <!-- </div>end col     -->
-    <!-- </div>end row -->
-
-    <!-- </div> end about detail -->
-    <!-- </div> end col         -->
-    <!-- </div>end row -->
-    <!-- </div>end container fluid -->
-    <!-- </section> -->
-    <!-- end section    -->
-    <!-- Skill & CTA End -->
-
-
-
-
-   
-
-
-
-    <!-- Contact Start -->
-    <section class="section pb-0" id="contact">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-12 text-center">
-                    <div class="container-title text-center mb-4 pb-2">
-                        <div class="titles">
-                            <h2 class="title text-capitalize mb-4">Contact Me</h2>
-                            <!-- <p class="pera-title para-desc-600 text-light-muted mb-0 mx-auto">Obviously I'm a Web
-                                Designer. Experienced with all stages of the development cycle for dynamic web projects.
-                            </p> -->
-                            <span></span>
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-
-            <div class="row">
-                <div class="col-md-4 mt-4 pt-2">
-                    <div class="contact-detail text-center">
-                        <div class="icon">
-                            <i data-feather="phone" class="fea icon-md"></i>
-                        </div>
-                        <div class="content mt-4">
-                            <h5 class="title">Phone</h5>
-                            <!-- <p class="text-light-muted">Promising development turmoil inclusive education transformative
-                                community</p> -->
-                            <a href="tel:+86156-9237-9116" class="text-primary">+86 156-9237-9116</a>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-md-4 mt-4 pt-2">
-                    <div class="contact-detail text-center">
-                        <div class="icon">
-                            <i data-feather="mail" class="fea icon-md"></i>
-                        </div>
-                        <div class="content mt-4">
-                            <h5 class="title">Email</h5>
-                            <!-- <p class="text-light-muted">Promising development turmoil inclusive education transformative
-                                community</p> -->
-                            <a href="mailto:contact@example.com" class="text-primary">rancunzhou123@gmail.com</a>
-                        </div>
-                    </div>
-                </div><!--end col-->
-
-                <div class="col-md-4 mt-4 pt-2">
-                    <div class="contact-detail text-center">
-                        <div class="icon">
-                            <i data-feather="map-pin" class="fea icon-md"></i>
-                        </div>
-                        <div class="content mt-4">
-                            <h5 class="title">Location</h5>
-                            <p class="text-light-muted">No.19 Yangguangxin Rd, Huaiyin District, <br>Jinan, Shandong,
-                                China</p>
-                            <!-- <a href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d39206.002432144705!2d-95.4973981212445!3d29.709510002925988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640c16de81f3ca5%3A0xf43e0b60ae539ac9!2sGerald+D.+Hines+Waterwall+Park!5e0!3m2!1sen!2sin!4v1566305861440!5m2!1sen!2sin"
-                                class="map-popup-view text-primary">View on Google map</a> -->
-                        </div>
-                    </div>
-                </div><!--end col-->
-            </div><!--end row-->
-        </div><!--end container-->
-    </section><!--end section-->
-
-    <section class="section pt-5">
-        <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-12">
-                    <div class="custom-form mb-sm-30">
-                        <form method="post" action="php/contact.php" name="myForm" onsubmit="return validateForm()">
-                            <p id="error-msg"></p>
-                            <div id="simple-msg"></div>
-                            <div class="row">
-                                <div class="col-lg-6">
-                                    <div class="row">
-                                        <div class="col-lg-12 col-md-6">
-                                            <div class="form-group">
-                                                <input name="name" id="name" type="text"
-                                                    class="form-control border rounded" placeholder="First Name :">
-                                            </div>
-                                        </div><!--end col-->
-                                        <div class="col-lg-12 col-md-6">
-                                            <div class="form-group">
-                                                <input name="email" id="email" type="email"
-                                                    class="form-control border rounded" placeholder="Your email :">
-                                            </div>
-                                        </div><!--end col-->
-                                        <div class="col-lg-12">
-                                            <div class="form-group">
-                                                <input name="subject" id="subject" class="form-control border rounded"
-                                                    placeholder="Your subject :">
-                                            </div>
-                                        </div><!--end col-->
-                                    </div><!--end row-->
-                                </div><!--end col-->
-
-                                <div class="col-lg-6">
-                                    <div class="form-group">
-                                        <textarea name="comments" id="comments" rows="4"
-                                            class="form-control border rounded" placeholder="Your Message :"></textarea>
-                                    </div>
-                                </div><!--end col-->
-                            </div><!--end row-->
-                            <div class="row">
-                                <div class="col-sm-12 text-end">
-                                    <input type="submit" id="submit" name="send"
-                                        class="submitBnt btn btn btn-primary rounded" value="Send Message">
-                                </div><!--end col-->
-                            </div><!--end row-->
-                        </form><!--end form-->
-                    </div><!--end custom-form-->
-                </div><!--end col-->
-            </div><!--end row-->
-        </div><!--end container-->
-    </section><!--end section-->
-    <!-- Contact End -->
-
-    <!-- Footer Start -->
-    <!-- <footer class="footer bg-light">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-12 text-center">
-                        <a href="javascript:void(0)" class="footer-logo text-black">Queue</a>
-                        <p class="para-desc mx-auto mt-5 text-black">Obviously I'm a Web Designer. Experienced with all stages of the development cycle for dynamic web projects.</p>
-                        <ul class="list-unstyled mb-0 mt-4 social-icon">
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-facebook"></i></a></li>
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-twitter"></i></a></li>
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-instagram"></i></a></li>
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-vimeo"></i></a></li>
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-google-plus"></i></a></li>
-                            <li class="list-inline-item me-1"><a href="javascript:void(0)" class="rounded-circle"><i class="mdi mdi-linkedin"></i></a></li>
-                        </ul>
-                    </div><!--end col-->
-    </div><!--end row-->
-    </div><!--end container-->
-    <!-- </footer>end footer -->
-    <!-- <footer class="footer footer-bar bg-black">
-            <div class="container text-foot text-center">
-                <p class="mb-0 text-white-50">© <script>document.write(new Date().getFullYear())</script> Queue. Design By <a href="http://www.bootstrapmb.com">bootstrapMB</a></p>
-            </div><!--end container-->
-    <!-- </footer><!--end footer-->
-    <!-- Footer End -->
-
-    <a href="javascript: void(0);" class="back-to-top btn btn-icon btn-soft-primary" id="back-to-top"
-        onclick="topFunction()">
-        <i data-feather="arrow-up" class="icons"></i>
-    </a>
-    <!-- Back to top -->
-
-
-    <!-- Javascript -->
-    <script src="js/bootstrap.bundle.min.js"></script>
-
-    <!-- Slider -->
-    <script src="js/tiny-slider.js "></script>
-    <script src="js/tiny-slider-init.js "></script>
-
-    <!-- MK Lightbox -->
-    <script src="js/mklb.js"></script>
-
-    <!-- Contact -->
-    <script src="js/contact.js"></script>
-
-    <!-- Counter init -->
-    <script src="js/counter.init.js"></script>
-
-    <!-- Feather icon -->
-    <script src="js/feather.min.js"></script>
-
-    <!-- Typed -->
-    <script src="js/typed.js"></script>
-    <script src="js/typed.init.js"></script>
-
-    <!-- Switcher -->
-    <script src="js/switcher.js"></script>
-
-    <!-- Main Js -->
-    <script src="js/app.js"></script>
+    <dialog class="box" id="box" aria-label="Media viewer">
+        <button type="button" class="box-close btn btn-line" id="box-close">Close</button>
+        <div id="box-body"></div>
+    </dialog>
+
+    <script src="js/waveforms.js"></script>
+    <script src="js/scene-portrait.js"></script>
+    <script src="js/scene-roll.js"></script>
+    <script src="js/site.js"></script>
 </body>
 
 </html>
